@@ -1,10 +1,20 @@
 # Retorno das entregas · POO com Python
 
-_Atualizado em dom, 29/11, às 10h10. Arquivo do professor: não precisa mexer nele._
+_Atualizado em ter, 01/12, às 05h49. Arquivo do professor: não precisa mexer nele._
 
 ## Em aberto
 
-Nada em aberto agora.
+### Aula 16 · Seg, 30/11
+
+| Exercício | Situação |
+|---|---|
+| ex01 | ✅ entregue em 30/11, às 21h34 |
+| ex02 | ✅ entregue em 30/11, às 21h34 |
+| ex03 | ✅ entregue em 30/11, às 21h34 |
+| ex04 | ⏳ falta entregar: o prazo é qua, 02/12, às 22h15. |
+| ex05 | ⏳ falta entregar: o prazo é qua, 02/12, às 22h15. |
+
+Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 
 ## Encerradas
 
