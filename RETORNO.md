@@ -1,20 +1,10 @@
 # Retorno das entregas · POO com Python
 
-_Atualizado em ter, 01/12, às 05h49. Arquivo do professor: não precisa mexer nele._
+_Atualizado em qui, 03/12, às 09h14. Arquivo do professor: não precisa mexer nele._
 
 ## Em aberto
 
-### Aula 16 · Seg, 30/11
-
-| Exercício | Situação |
-|---|---|
-| ex01 | ✅ entregue em 30/11, às 21h34 |
-| ex02 | ✅ entregue em 30/11, às 21h34 |
-| ex03 | ✅ entregue em 30/11, às 21h34 |
-| ex04 | ⏳ falta entregar: o prazo é qua, 02/12, às 22h15. |
-| ex05 | ⏳ falta entregar: o prazo é qua, 02/12, às 22h15. |
-
-Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
+Nada em aberto agora.
 
 ## Encerradas
 
@@ -183,5 +173,17 @@ Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 | ex03 | ✅ entregue em 26/11, às 22h17 |
 | ex04 | ⚠️ entregue com atraso em 28/11, às 22h37: vale 70% |
 | ex05 | ⚠️ entregue com atraso em 28/11, às 22h37: vale 70% |
+
+Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
+
+### Aula 16 · Seg, 30/11
+
+| Exercício | Situação |
+|---|---|
+| ex01 | ✅ entregue em 30/11, às 21h34 |
+| ex02 | ✅ entregue em 30/11, às 21h34 |
+| ex03 | ✅ entregue em 30/11, às 21h34 |
+| ex04 | ❌ não entregue até o prazo (02/12, às 22h15). Ainda vale 70% se enviado até 18/12. |
+| ex05 | ❌ não entregue até o prazo (02/12, às 22h15). Ainda vale 70% se enviado até 18/12. |
 
 Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
