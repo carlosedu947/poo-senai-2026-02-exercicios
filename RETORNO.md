@@ -1,10 +1,20 @@
 # Retorno das entregas · POO com Python
 
-_Atualizado em seg, 07/12, às 09h35. Arquivo do professor: não precisa mexer nele._
+_Atualizado em seg, 07/12, às 21h25. Arquivo do professor: não precisa mexer nele._
 
 ## Em aberto
 
-Nada em aberto agora.
+### Aula 18 · Seg, 07/12
+
+| Exercício | Situação |
+|---|---|
+| ex01 | ⏳ falta entregar: o prazo é seg, 07/12, às 23h59. |
+| ex02 | ⏳ falta entregar: o prazo é seg, 07/12, às 23h59. |
+| ex03 | ⏳ falta entregar: o prazo é seg, 07/12, às 23h59. |
+| ex04 | ⏳ falta entregar: o prazo é qua, 09/12, às 23h59. |
+| ex05 | ⏳ falta entregar: o prazo é qua, 09/12, às 23h59. |
+
+Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 
 ## Encerradas
 
@@ -171,8 +181,8 @@ Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 | ex01 | ✅ entregue em 26/11, às 22h17 |
 | ex02 | ✅ entregue em 26/11, às 22h17 |
 | ex03 | ✅ entregue em 26/11, às 22h17 |
-| ex04 | ⚠️ entregue com atraso em 28/11, às 22h37: vale 70% |
-| ex05 | ⚠️ entregue com atraso em 28/11, às 22h37: vale 70% |
+| ex04 | ✅ entregue em 28/11, às 22h37 |
+| ex05 | ✅ entregue em 28/11, às 22h37 |
 
 Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 
@@ -183,8 +193,8 @@ Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 | ex01 | ✅ entregue em 30/11, às 21h34 |
 | ex02 | ✅ entregue em 30/11, às 21h34 |
 | ex03 | ✅ entregue em 30/11, às 21h34 |
-| ex04 | ❓ arquivo com nome errado ou fora da pasta (`ex04 (1).py`): não conta como entrega. Envie como `ex04.py` dentro de `aula-16/`. Ainda vale 70% se enviado até 18/12. |
-| ex05 | ❓ arquivo com nome errado ou fora da pasta (`ex05 (1).py`): não conta como entrega. Envie como `ex05.py` dentro de `aula-16/`. Ainda vale 70% se enviado até 18/12. |
+| ex04 | ⚠️ entregue com atraso em 07/12, às 18h40: vale 70% |
+| ex05 | ⚠️ entregue com atraso em 07/12, às 18h40: vale 70% |
 
 Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 
@@ -195,7 +205,7 @@ Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 | ex01 | ✅ entregue em 03/12, às 21h20 |
 | ex02 | ✅ entregue em 03/12, às 21h20 |
 | ex03 | ✅ entregue em 03/12, às 21h20 |
-| ex04 | ❌ não entregue até o prazo (05/12, às 22h15). Ainda vale 70% se enviado até 18/12. |
-| ex05 | ❌ não entregue até o prazo (05/12, às 22h15). Ainda vale 70% se enviado até 18/12. |
+| ex04 | ⚠️ entregue com atraso em 07/12, às 18h39: vale 70% |
+| ex05 | ⚠️ entregue com atraso em 07/12, às 18h39: vale 70% |
 
 Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
