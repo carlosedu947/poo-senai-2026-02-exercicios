@@ -1,6 +1,6 @@
 # Retorno das entregas · POO com Python
 
-_Atualizado em seg, 07/12, às 21h25. Arquivo do professor: não precisa mexer nele._
+_Atualizado em seg, 07/12, às 21h34. Arquivo do professor: não precisa mexer nele._
 
 ## Em aberto
 
@@ -8,9 +8,9 @@ _Atualizado em seg, 07/12, às 21h25. Arquivo do professor: não precisa mexer n
 
 | Exercício | Situação |
 |---|---|
-| ex01 | ⏳ falta entregar: o prazo é seg, 07/12, às 23h59. |
-| ex02 | ⏳ falta entregar: o prazo é seg, 07/12, às 23h59. |
-| ex03 | ⏳ falta entregar: o prazo é seg, 07/12, às 23h59. |
+| ex01 | ✅ entregue em 07/12, às 21h25 |
+| ex02 | ✅ entregue em 07/12, às 21h25 |
+| ex03 | ✅ entregue em 07/12, às 21h25 |
 | ex04 | ⏳ falta entregar: o prazo é qua, 09/12, às 23h59. |
 | ex05 | ⏳ falta entregar: o prazo é qua, 09/12, às 23h59. |
 
