@@ -1,20 +1,10 @@
 # Retorno das entregas · POO com Python
 
-_Atualizado em qua, 09/12, às 14h40. Arquivo do professor: não precisa mexer nele._
+_Atualizado em qui, 10/12, às 13h21. Arquivo do professor: não precisa mexer nele._
 
 ## Em aberto
 
-### Aula 18 · Seg, 07/12
-
-| Exercício | Situação |
-|---|---|
-| ex01 | ✅ entregue em 07/12, às 21h25 |
-| ex02 | ✅ entregue em 07/12, às 21h25 |
-| ex03 | ✅ entregue em 07/12, às 21h25 |
-| ex04 | ✅ entregue em 08/12, às 09h45 |
-| ex05 | ✅ entregue em 08/12, às 09h45 |
-
-Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
+Nada em aberto agora.
 
 ## Encerradas
 
@@ -207,5 +197,17 @@ Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
 | ex03 | ✅ entregue em 03/12, às 21h20 |
 | ex04 | ⚠️ entregue com atraso em 07/12, às 18h39: vale 70% |
 | ex05 | ⚠️ entregue com atraso em 07/12, às 18h39: vale 70% |
+
+Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
+
+### Aula 18 · Seg, 07/12
+
+| Exercício | Situação |
+|---|---|
+| ex01 | ✅ entregue em 07/12, às 21h25 |
+| ex02 | ✅ entregue em 07/12, às 21h25 |
+| ex03 | ✅ entregue em 07/12, às 21h25 |
+| ex04 | ✅ entregue em 08/12, às 09h45 |
+| ex05 | ✅ entregue em 08/12, às 09h45 |
 
 Opcionais: ex06 não enviado · ex07 não enviado · ex08 não enviado
