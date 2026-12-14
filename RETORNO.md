@@ -1,10 +1,17 @@
 # Retorno das entregas · POO com Python
 
-_Atualizado em seg, 14/12, às 07h26. Arquivo do professor: não precisa mexer nele._
+_Atualizado em seg, 14/12, às 19h58. Arquivo do professor: não precisa mexer nele._
 
 ## Em aberto
 
-Nada em aberto agora.
+### Aula 20 · Seg, 14/12
+
+| Exercício | Situação |
+|---|---|
+| ex01 | ⏳ falta entregar: o prazo é qua, 16/12, às 23h59. |
+| ex02 | ⏳ falta entregar: o prazo é qua, 16/12, às 23h59. |
+| ex03 | ⏳ falta entregar: o prazo é qua, 16/12, às 23h59. |
+| ex04 | ⏳ falta entregar: o prazo é qua, 16/12, às 23h59. |
 
 ## Encerradas
 
